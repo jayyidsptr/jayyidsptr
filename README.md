@@ -10,7 +10,7 @@ I'm **Putra**, a full-stack developer and code mentor based in Indonesia. I run 
 
 ## On GitHub
 
-<a href="https://github.com/jayyidsptr?tab=overview"><picture><source media="(max-width: 600px)" srcset="profile/cards/activity-mobile.svg" width="480" height="520"><img src="profile/cards/activity.svg" width="960" height="400" alt="487 contributions in the last 12 months, 34 public original repos, 82 active days, and a 9-day longest streak. Updated 2026-12-20."></picture></a>
+<a href="https://github.com/jayyidsptr?tab=overview"><picture><source media="(max-width: 600px)" srcset="profile/cards/activity-mobile.svg" width="480" height="520"><img src="profile/cards/activity.svg" width="960" height="400" alt="490 contributions in the last 12 months, 34 public original repos, 84 active days, and a 9-day longest streak. Updated 2026-12-20."></picture></a>
 
 <picture><source media="(max-width: 600px)" srcset="profile/cards/languages-mobile.svg" width="480" height="400"><img src="profile/cards/languages.svg" width="960" height="220" alt="Primary languages across my public, non-fork repositories. Repository counts describe this collection, not coding time or proficiency."></picture>
 
