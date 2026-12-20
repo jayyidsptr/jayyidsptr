@@ -2,7 +2,7 @@ import copy
 import unittest
 from xml.etree import ElementTree as ET
 
-from generate import BLUE, GREY, INK, PAPER, activity, metrics, svg, text
+from generate import BLUE, GREY, INK, PAPER, profile, metrics, svg, text
 
 
 def fixture(counts):
@@ -38,7 +38,8 @@ class ProfileTest(unittest.TestCase):
         data = metrics(user)
         self.assertEqual((data["active"], data["longest"], data["languages"]), (0, 0, []))
         for mobile in (False, True):
-            ET.fromstring(activity(data, mobile))
+            for dark in (False, True):
+                ET.fromstring(profile(data, mobile, dark))
 
     def test_incomplete_data_is_rejected(self):
         user = fixture([1])
@@ -62,7 +63,9 @@ class ProfileTest(unittest.TestCase):
             channels = [int(color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
             return sum(weight * (v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4)
                        for weight, v in zip((.2126, .7152, .0722), channels))
-        for foreground, background in [(INK, PAPER), (GREY, PAPER), (BLUE, PAPER), (PAPER, BLUE), (PAPER, INK)]:
+        for foreground, background in [(INK, PAPER), (GREY, PAPER), (BLUE, PAPER),
+                                       ('#E6EDF3', '#0D1117'), ('#A0AAB8', '#0D1117'),
+                                       ('#79A8FF', '#0D1117')]:
             a, b = sorted([luminance(foreground), luminance(background)])
             self.assertGreaterEqual((b + .05) / (a + .05), 4.5)
 
