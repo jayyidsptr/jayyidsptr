@@ -18,6 +18,7 @@ The owner selected [GitAscii](https://github.com/Igorcbraz/GitAscii) as a new di
 - Color: PRACODE blue `#2563EB` on paper; lighter blue `#79A8FF` preserves contrast on dark backgrounds.
 - Typography: monospace supports ASCII artwork and aligned information rather than simulating a terminal window.
 - Logo: converted from the owner's PRACODE project, `public/brand/logo-black.webp`, into 58 columns and 36 rows. The owner explicitly requested their logo instead of a portrait. The committed ASCII file needs no image library at runtime.
+- Mobile uses the original vector mark from `public/brand/bimi-logo.svg` (saved as `profile/logo.svg`) because ASCII glyphs become indistinct at phone sizes. Desktop keeps the ASCII artwork.
 - Layout: logo and biography sit beside each other on desktop; mobile places compact numbers beside the logo and biography beneath. Native links and three short project entries replace oversized cards.
 - Theme: four self-contained SVGs selected with `<picture>` cover desktop/mobile and light/dark. Intrinsic SVG dimensions with HTML `width="100%"` avoid GitHub's fixed-height behavior.
 - Identity: founder status was confirmed by the owner. No career history, skill percentages, certifications, or private repository details are invented.

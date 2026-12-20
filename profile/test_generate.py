@@ -20,6 +20,15 @@ def fixture(counts):
 
 
 class ProfileTest(unittest.TestCase):
+    def test_mobile_uses_vector_logo_and_desktop_keeps_ascii(self):
+        data = metrics(fixture([1]))
+        ns = '{http://www.w3.org/2000/svg}'
+        for dark in (False, True):
+            mobile = ET.fromstring(profile(data, True, dark))
+            self.assertGreater(len(mobile.findall('.//' + ns + 'path')), 2)
+            self.assertNotIn('xml:space="preserve"', profile(data, True, dark))
+            self.assertIn('xml:space="preserve"', profile(data, False, dark))
+
     def test_counts_streak_resets_and_monthly_totals(self):
         data = metrics(fixture([2, 1, 0, 3, 4, 1]))
         self.assertEqual((data["total"], data["active"], data["longest"]), (11, 5, 3))

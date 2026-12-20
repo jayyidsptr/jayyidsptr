@@ -78,14 +78,19 @@ def profile(data, mobile=False, dark=False):
     body = text(24, 39, "Putra", 28, fg, 700)
     body += text(24, 68, "@jayyidsptr", 17, accent)
     body += f'<path d="M24 87H{w - 24}" stroke="{line}"/>'
-    portrait = (ROOT / "avatar.txt").read_text().splitlines()
-    if len(portrait) != 36 or any(len(row) > 58 for row in portrait):
-        raise ValueError("ASCII logo must fit a 58 by 36 character canvas.")
-    x, y, font, spacing = (24, 111, 5.8, 6.3) if mobile else (24, 114, 6.5, 5.8)
-    body += '<g xml:space="preserve">'
-    for i, row in enumerate(portrait):
-        body += text(x, y + i * spacing, row, font, accent)
-    body += '</g>'
+    if mobile:
+        logo = ET.parse(ROOT / "logo.svg").getroot().find("{http://www.w3.org/2000/svg}g")
+        logo.set("fill", accent)
+        body += '<g transform="translate(28 125) scale(0.19)">'
+        body += ET.tostring(logo, encoding="unicode") + '</g>'
+    else:
+        portrait = (ROOT / "avatar.txt").read_text().splitlines()
+        if len(portrait) != 36 or any(len(row) > 58 for row in portrait):
+            raise ValueError("ASCII logo must fit a 58 by 36 character canvas.")
+        body += '<g xml:space="preserve">'
+        for i, row in enumerate(portrait):
+            body += text(24, 114 + i * 5.8, row, 6.5, accent)
+        body += '</g>'
     x = 252 if mobile else 320
     if mobile:
         for i, (value, label) in enumerate([
@@ -114,7 +119,7 @@ def profile(data, mobile=False, dark=False):
         body += text(24, 371, "TypeScript / React / Next.js / Laravel / Node.js / Figma", 18, fg)
         body += text(24, 404,
                      f'{data["repos"]} public repos   /   {data["total"]:,} contributions   /   {data["active"]} active days', 18, accent)
-    return svg(w, h, "PRACODE logo as ASCII. Putra, founder of PRACODE Studio. "
+    return svg(w, h, "PRACODE logo. Putra, founder of PRACODE Studio. "
                f'{data["repos"]} public original repos and {data["total"]} contributions in the last 12 months.', body, bg)
 
 
