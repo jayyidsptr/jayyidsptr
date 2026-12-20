@@ -17,10 +17,12 @@ Reference: https://github.com/ilramdhan, supplied by the owner as inspiration fo
 
 Brand source: the owner's PRACODE project, `designs/social/brand-tokens.json`, `app/globals.css`, and `public/brand/bimi-logo.svg`. The studio mark in `brand.svg` is copied from that existing brand asset, not redrawn.
 
-- ENERGY 3 / RHYTHM 2 / MOTION 1: bold editorial type, a quieter project index, no animation.
+- ENERGY 3 / RHYTHM 3 / MOTION 1: editorial nameplate, an angled studio calling card, varied project covers, and static artwork.
 - Color: PRACODE blue `#2563EB`, ink `#0B0B0F`, paper `#F8FAFC`; grey `#62646A` comes from the site's accessible text palette.
-- Typography: Arial/Helvetica gives self-contained SVGs dependable rendering without external fonts; oversized name and numbers establish hierarchy.
-- Layout: a split identity cover, a full-width activity graphic, and numbered project rows distinguish this from the reference's multicolor card grid.
+- Typography: italic Georgia gives the founder's name and closing invitation a personal editorial voice; Arial/Helvetica keeps supporting copy and data legible without external font requests.
+- Layout: a blue founder cover with an angled studio calling card, ink contribution chart with a blue metric column, and alternating ink/blue project monograms give each content type its own visual hierarchy.
+- The studio card's slight rotation suggests a physical calling card and connects the personal profile to its founder's company; it is static and does not imply an interactive control.
+- Project initials are typographic cover art, not project logos; they make the repository index easier to scan without inventing product branding.
 - Spacing: 32-unit margins and larger gaps around section headings keep dense GitHub content readable.
 - Artwork: only the existing PRACODE mark is used; no decorative symbols, invented portraits, or fake product screenshots.
 - Theme: fixed paper and ink panels intentionally reproduce PRACODE's brand contrast on both GitHub themes.
@@ -38,7 +40,7 @@ The profile bio, company, and website can be updated with `gh api --method PATCH
 
 ## Verification / 2026-12-20
 
-The Antislop delivery gate was scoped to this README and its SVGs. Hard Gate: pass. Purpose-Gate: pass with reasons above. Liveliness: ENERGY 3 / RHYTHM 2 / MOTION 1 verified. Craftsmanship and consistency: pass. Forms, app loading states, custom navigation controls, and performance field metrics are outside this static README's scope; GitHub supplies page behavior.
+The Antislop delivery gate was scoped to this README and its SVGs. Hard Gate: pass. Purpose-Gate: pass with reasons above. Liveliness: ENERGY 3 / RHYTHM 3 / MOTION 1 verified. Craftsmanship and consistency: pass. Forms, app loading states, custom navigation controls, and performance field metrics are outside this static README's scope; GitHub supplies page behavior.
 
 - Six unittest checks passed: monthly totals and streak resets, missing dates, zero activity, incomplete data, XML escaping, and WCAG AA text contrast.
 - GitHub's Markdown API rendered the README, preserving `<picture>` and mobile sources.

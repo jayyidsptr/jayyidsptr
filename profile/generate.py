@@ -76,8 +76,9 @@ def svg(width, height, title, body, background=PAPER):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
             f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">'
             f'<title id="title">{escape(title)}</title>'
-            f'<g font-family="Arial, Helvetica, sans-serif">'
-            f'{rect(0, 0, width, height, background, 16)}{body}</g></svg>\n')
+            f'<defs><clipPath id="canvas">{rect(0, 0, width, height, PAPER, 20)}</clipPath></defs>'
+            f'<g font-family="Arial, Helvetica, sans-serif" clip-path="url(#canvas)">'
+            f'{rect(0, 0, width, height, background)}{body}</g></svg>\n')
 
 
 def brand(x, y, size):
@@ -87,74 +88,89 @@ def brand(x, y, size):
 
 
 def hero(mobile):
-    w, h = (480, 550) if mobile else (960, 390)
-    body = text(36, 48, "jayyidsptr / Indonesia", 20, PAPER)
-    body += text(32, 158 if mobile else 175, "Putra.", 104 if mobile else 128, PAPER, 700)
-    body += text(36, 210 if mobile else 242, "I build for the web.", 29 if mobile else 34, PAPER, 700)
-    body += text(36, 252 if mobile else 280, "Full-stack developer", 23, PAPER)
-    body += text(36, 284 if mobile else 312, "& code mentor.", 23, PAPER)
-    x, y, pw, ph = (24, 324, 432, 202) if mobile else (650, 24, 286, 342)
-    body += rect(x, y, pw, ph, BLUE, 10)
-    body += brand(x + (250 if mobile else 68), y + (28 if mobile else 36), 150)
-    body += text(x + 26, y + (76 if mobile else 251), "PRACODE", 32, PAPER, 700)
-    body += text(x + 26, y + (108 if mobile else 281), "Studio", 25, PAPER)
-    body += text(x + 26, y + ph - 24, "Design. Code. Deliver.", 19, PAPER)
-    return svg(w, h, "Putra. Full-stack developer and code mentor in Indonesia. Building PRACODE Studio.", body, INK)
+    w, h = (480, 660) if mobile else (960, 490)
+    body = text(32 if mobile else 44, 48, "jayyidsptr / Indonesia", 20, PAPER)
+    body += '<g font-family="Georgia, Times New Roman, serif" font-style="italic">'
+    body += text(28 if mobile else 38, 167 if mobile else 220, "Putra.", 118 if mobile else 154, PAPER)
+    body += '</g>'
+    body += text(32 if mobile else 44, 225 if mobile else 286,
+                 "Founder, PRACODE Studio", 28 if mobile else 32, PAPER, 700)
+    body += text(32 if mobile else 44, 265 if mobile else 332, "Full-stack developer & code mentor.", 22 if mobile else 25, PAPER)
+    x, y, pw, ph = (42, 315, 396, 222) if mobile else (654, 72, 250, 316)
+    body += f'<g transform="rotate({-3 if mobile else 5} {x + pw / 2} {y + ph / 2})">'
+    body += rect(x, y, pw, ph, INK, 12)
+    body += brand(x + (245 if mobile else 55), y + (39 if mobile else 28), 126 if mobile else 140)
+    body += text(x + 25, y + (76 if mobile else 210), "PRACODE", 31, PAPER, 700)
+    body += text(x + 25, y + (118 if mobile else 260), "Studio", 24, PAPER)
+    body += text(x + 25, y + ph - 20, "Founded by Putra.", 17, PAPER)
+    body += '</g>'
+    strip_y = h - (84 if mobile else 72)
+    body += rect(0, strip_y, w, h - strip_y, PAPER)
+    body += text(32 if mobile else 44, strip_y + 35 if mobile else strip_y + 46,
+                 "Thoughtful interfaces." if mobile else "Thoughtful interfaces. Useful software.", 23 if mobile else 27, INK, 700)
+    if mobile:
+        body += text(32, h - 17, "Useful software.", 23, INK, 700)
+    return svg(w, h, "Putra, founder of PRACODE Studio. Full-stack developer and code mentor in Indonesia.", body, BLUE)
 
 
 def studio(mobile):
-    w, h = (480, 305) if mobile else (960, 180)
-    body = text(32, 47, "Currently building", 21, GREY)
-    body += text(32, 96, "PRACODE Studio", 34 if mobile else 40, INK, 700)
-    lines = ["Websites, UI/UX design,", "and system integrations", "for businesses in Indonesia."] if mobile else ["Websites, UI/UX design, and system integrations."]
-    for i, line in enumerate(lines):
-        body += text(32, 140 + 32 * i, line, 23, GREY)
-    body += text(32 if mobile else 695, 267 if mobile else 96, "pracodestudio.com", 23, BLUE, 700)
-    return svg(w, h, "PRACODE Studio: websites, UI/UX design, and system integrations. Visit pracodestudio.com.", body)
+    w, h = (480, 335) if mobile else (960, 245)
+    body = text(32, 46, "The studio I founded", 21, PAPER)
+    body += text(32, 108, "PRACODE Studio.", 43 if mobile else 55, PAPER, 700)
+    x, y = (32, 166) if mobile else (540, 68)
+    for i, line in enumerate(["Websites. UI/UX design.", "System integrations."]):
+        body += text(x, y + i * 35, line, 24, PAPER)
+    body += text(32, h - 63, "Independent studio / Indonesia", 20, PAPER)
+    body += text(32 if mobile else 540, h - 27 if mobile else h - 63,
+                 "pracodestudio.com", 24, PAPER, 700)
+    return svg(w, h, "PRACODE Studio, founded by Putra. Websites, UI/UX design and system integrations in Indonesia.", body, INK)
 
 
 def activity(data, mobile):
-    w, h = (480, 520) if mobile else (960, 400)
-    body = text(32, 48, "GitHub, in numbers", 26, PAPER, 700)
-    body += text(32, 144, f'{data["total"]:,}', 90, PAPER, 700)
-    body += text(32, 190, "contributions / last 12 months", 22, PAPER)
+    w, h = (480, 600) if mobile else (960, 430)
+    body = text(32, 38, "The work, in commits.", 24, PAPER, 700)
+    body += text(28, 174 if mobile else 186, f'{data["total"]:,}', 110 if mobile else 120, PAPER, 700)
+    body += text(32, 225 if mobile else 239, "contributions / last 12 months", 22, PAPER)
+    if not mobile:
+        body += rect(640, 24, 296, 382, BLUE, 12)
     for i, (value, label) in enumerate([
-        (data["repos"], "public originals"), (data["active"], "active days"),
-        (data["longest"], "longest streak, days"),
+        (data["repos"], "Original repos"), (data["active"], "Active days"),
+        (data["longest"], "Best streak" if mobile else "Best streak, days"),
     ]):
-        x, y = (32, 245 + i * 82) if mobile else (405 + i * 181, 128)
-        body += text(x, y, value, 46, PAPER, 700)
-        body += text(x, y + 29, label, 19 if mobile else 17, PAPER)
-    chart_x, chart_y, chart_w = (215, 274, 230) if mobile else (32, 235, 896)
+        x, y = (32 + i * 148, 286) if mobile else (670, 106 + i * 121)
+        body += text(x, y, value, 46 if mobile else 55, PAPER, 700)
+        body += text(x, y + (31 if mobile else 42), label, 19 if mobile else 21, PAPER)
+    chart_x, chart_y, chart_w = (32, 389, 416) if mobile else (32, 285, 568)
     months = data["months"]
     step = chart_w / len(months)
     peak = max((count for _, count in months), default=0) or 1
     for i, (month, count) in enumerate(months):
-        bar_h = round(count / peak * (125 if mobile else 70))
+        bar_h = round(count / peak * (115 if mobile else 70))
         x = round(chart_x + i * step)
-        body += rect(x, chart_y + 125 - bar_h if mobile else chart_y + 70 - bar_h,
-                     round(step - 6), max(2, bar_h), PAPER, 2)
+        body += rect(x, chart_y + (115 if mobile else 70) - bar_h,
+                     round(step - 7), max(2, bar_h), BLUE, 2)
         if not mobile or i % 3 == 0 or i == len(months) - 1:
-            body += text(x, chart_y + (154 if mobile else 98),
+            body += text(x, chart_y + (143 if mobile else 98),
                          date.fromisoformat(month + "-01").strftime("%b"), 15 if mobile else 18, PAPER)
-    body += text(215 if mobile else 32, 250 if mobile else 223,
-                 "Monthly activity" if mobile else "Monthly contributions", 18 if mobile else 20, PAPER)
-    body += text(32, h - 25, f'GitHub API · updated {data["updated"]}', 18, PAPER)
+    body += text(32, 363 if mobile else 272, "Monthly contributions", 20, PAPER)
+    body += text(32, h - 24, f'Updated {data["updated"]} · best streak measured in days', 16 if mobile else 17, PAPER)
     title = (f'{data["total"]} contributions in the last 12 months; {data["repos"]} public non-fork repositories; '
              f'{data["active"]} active days; longest streak {data["longest"]} days. Updated {data["updated"]}.')
-    return svg(w, h, title, body, BLUE)
+    return svg(w, h, title, body, INK)
 
 
 def languages(data, mobile):
-    w, h = (480, 400) if mobile else (960, 220)
-    body = text(32, 48, "Languages across my repos", 27, INK, 700)
+    w, h = (480, 440) if mobile else (960, 265)
+    body = text(32, 48, "Languages in the mix.", 30, INK, 700)
     body += text(32, 81, "Public originals, by primary language", 20, GREY)
     if not data["languages"]:
         body += text(32, 145, "No language data available yet.", 23, GREY)
     for i, (name, count) in enumerate(data["languages"]):
-        x, y = (32, 135 + i * 51) if mobile else (32 + i * 180, 137)
+        x, y = (32, 141 + i * 62) if mobile else (32 + i * 180, 132)
         body += text(x, y, name, 23, INK, 700)
-        body += text(x if not mobile else 333, y + (38 if not mobile else 0), f'{count} repos', 21, BLUE)
+        body += text(x if not mobile else 398, y + (60 if not mobile else 0), count, 21 if mobile else 42, BLUE, 700)
+        width = 143 * count / max(value for _, value in data["languages"])
+        body += rect(220 if mobile else x, y - 12 if mobile else y + 83, width, 8, BLUE, 3)
     return svg(w, h, "Primary languages across public non-fork repositories: " +
                ", ".join(f"{name}: {count}" for name, count in data["languages"]), body)
 
@@ -169,37 +185,47 @@ PROJECTS = [
 
 def project(item, index, mobile):
     _, name, category, line1, line2, language = item
-    w, h = (480, 270) if mobile else (960, 174)
-    body = text(28, 42, f'0{index}', 22, BLUE, 700)
-    body += text(78, 42, category, 20, GREY)
-    body += text(28, 101, name, 36, INK, 700)
-    body += text(28, 234 if mobile else 143, language, 20, BLUE)
-    x, y = (28, 152) if mobile else (445, 79)
+    w, h = (480, 340) if mobile else (960, 245)
+    cover = BLUE if index % 2 else INK
+    monogram = ["Q", "sh", "db", "P"][index - 1]
+    body = rect(0 if mobile else 16, 0 if mobile else 16, w if mobile else 214, 90 if mobile else 213, cover, 12)
+    body += '<g font-family="Georgia, Times New Roman, serif" font-style="italic">'
+    body += text(366 if mobile else 48, 73 if mobile else 165, monogram, 73 if mobile else 115, PAPER)
+    body += '</g>'
+    body += text(28 if mobile else 270, 38 if mobile else 46, f'0{index} / Selected project', 19, PAPER if mobile else GREY)
+    body += text(28 if mobile else 270, 146 if mobile else 99, name, 39, INK, 700)
+    x, y = (28, 192) if mobile else (270, 143)
     body += text(x, y, line1, 24, GREY) + text(x, y + 33, line2, 24, GREY)
+    body += text(28 if mobile else 270, h - 31, language, 21, BLUE, 700)
+    body += text(285 if mobile else 768, h - 31, "View repository", 20, INK)
     return svg(w, h, f'{name}: {line1} {line2} {language}. Open repository.', body)
 
 
 def stack(mobile):
-    w, h = (480, 465) if mobile else (960, 285)
-    body = text(32, 48, "What I work with", 29, INK, 700)
+    w, h = (480, 505) if mobile else (960, 320)
+    body = text(32, 52, "Design × engineering.", 34 if mobile else 40, INK, 700)
     rows = [("Frontend", "TypeScript · React · Next.js"),
             ("Backend", "Node.js · PHP · Laravel"),
             ("Data & delivery", "MySQL · Docker · Vercel"),
             ("Design", "Figma · UI/UX")]
     for i, (label, value) in enumerate(rows):
-        y = 98 + i * (92 if mobile else 48)
+        y = 109 + i * (92 if mobile else 48)
         body += text(32, y, label, 22, BLUE, 700)
         body += text(32 if mobile else 260, y + (33 if mobile else 0), value, 23, INK)
     return svg(w, h, "Tools: TypeScript, React, Next.js, Node.js, PHP, Laravel, MySQL, Docker, Vercel, Figma and UI/UX.", body)
 
 
 def footer(mobile):
-    w, h = (480, 285) if mobile else (960, 225)
-    body = text(32, 48, "Have a project in mind?", 23, PAPER)
-    body += text(32, 111, "Let's work on it.", 42 if mobile else 58, PAPER, 700)
-    body += text(32, 160 if mobile else 166, "Website · Design · Integration", 22, PAPER)
-    body += text(32 if mobile else 650, h - 34, "Talk to PRACODE Studio", 24, PAPER, 700)
-    return svg(w, h, "Have a project in mind? Talk to PRACODE Studio about websites, design and integration.", body, INK)
+    w, h = (480, 345) if mobile else (960, 285)
+    body = text(32, 48, "Have something in mind?", 23, PAPER)
+    body += '<g font-family="Georgia, Times New Roman, serif" font-style="italic">'
+    body += text(28, 126 if mobile else 151, "Let's make", 59 if mobile else 86, PAPER)
+    body += text(28 if mobile else 451, 196 if mobile else 151, "it happen.", 59 if mobile else 86, PAPER)
+    body += '</g>'
+    body += text(32, h - 70, "Work directly with the founder.", 23, PAPER)
+    body += text(32 if mobile else 658, h - 29 if mobile else h - 70,
+                 "Talk to PRACODE Studio", 23, PAPER, 700)
+    return svg(w, h, "Work directly with Putra, founder of PRACODE Studio. Discuss your website, UI/UX design or integration project.", body, BLUE)
 
 
 def render(user):

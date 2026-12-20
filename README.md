@@ -1,14 +1,14 @@
 <!-- Generated from profile/README.md by profile/generate.py. Edit that template, then regenerate. -->
 
-<a href="https://pracodestudio.com"><picture><source media="(max-width: 600px)" srcset="profile/cards/hero-mobile.svg"><img src="profile/cards/hero.svg" width="100%" alt="Putra. Full-stack developer and code mentor based in Indonesia. Building PRACODE Studio." fetchpriority="high"></picture></a>
+<a href="https://pracodestudio.com"><picture><source media="(max-width: 600px)" srcset="profile/cards/hero-mobile.svg"><img src="profile/cards/hero.svg" width="100%" alt="Putra. Founder of PRACODE Studio, full-stack developer and code mentor based in Indonesia." fetchpriority="high"></picture></a>
 
 <p align="center"><a href="https://jayyidsptr.github.io">Personal portfolio</a> · <a href="https://pracodestudio.com">PRACODE Studio</a> · <a href="https://linkedin.com/in/jayyidsptr">LinkedIn</a> · <a href="https://instagram.com/jayyidsptr">Instagram</a></p>
 
-I'm **Putra**, a full-stack developer and code mentor based in Indonesia. I run **PRACODE Studio**, working on websites, UI/UX design, and system integrations. Here you'll find my public projects, APIs, and experiments.
+I'm **Putra**, founder of **PRACODE Studio**, full-stack developer, and code mentor based in Indonesia. I bring design and development together to build websites and connect business systems. This is where I share my public projects, APIs, and experiments.
 
-<a href="https://pracodestudio.com"><picture><source media="(max-width: 600px)" srcset="profile/cards/studio-mobile.svg"><img src="profile/cards/studio.svg" width="100%" alt="Currently building PRACODE Studio: websites, UI/UX design, and system integrations for businesses in Indonesia."></picture></a>
+<a href="https://pracodestudio.com"><picture><source media="(max-width: 600px)" srcset="profile/cards/studio-mobile.svg"><img src="profile/cards/studio.svg" width="100%" alt="The studio I founded: PRACODE Studio. Websites, UI/UX design, and system integrations for businesses in Indonesia."></picture></a>
 
-## On GitHub
+## Code & contributions
 
 <a href="https://github.com/jayyidsptr?tab=overview"><picture><source media="(max-width: 600px)" srcset="profile/cards/activity-mobile.svg"><img src="profile/cards/activity.svg" width="100%" alt="491 contributions in the last 12 months, 34 public original repos, 84 active days, and a 9-day longest streak. Updated 2026-12-20."></picture></a>
 
@@ -34,7 +34,7 @@ I'm **Putra**, a full-stack developer and code mentor based in Indonesia. I run 
 
 ## Let's connect
 
-For website, design, and integration work, [send a project brief to PRACODE Studio](https://pracodestudio.com/#contact).
+Work directly with me on your next website, design, or integration project. [Send a brief to PRACODE Studio](https://pracodestudio.com/#contact).
 
 [Personal portfolio](https://jayyidsptr.github.io) · [LinkedIn](https://linkedin.com/in/jayyidsptr) · [Instagram](https://instagram.com/jayyidsptr) · [CodePen](https://codepen.io/jayyidsptr)
 
