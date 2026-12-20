@@ -1,27 +1,41 @@
-[![MasterHead](https://developers.giphy.com/branch/master/static/api-512d36c09662682717108a38bbb5c57d.gif)](https://jayyidsptr.github.io)
-# 💫 About Me:
-Hey there 👋<br><br>I’m Putra, a senior full-stack engineer, creative coder and self-proclaimed designer who specializes in front-end development. I make it my mission to translate user-focused designs into pixel-perfect websites or applications that run blazing fast.
+<!-- Generated from profile/README.md by profile/generate.py. Edit that template, then regenerate. -->
 
+<a href="https://pracodestudio.com"><picture><source media="(max-width: 600px)" srcset="profile/cards/hero-mobile.svg" width="480" height="550"><img src="profile/cards/hero.svg" width="960" height="390" alt="Putra. Full-stack developer and code mentor based in Indonesia. Building PRACODE Studio." fetchpriority="high"></picture></a>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/jayyidsptr) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/jayyidsptr) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/jayyidsptr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jayyidsptr) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/jayyidsptr) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/jayyidsptr) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/jayyidsptr) 
+<p align="center"><a href="https://jayyidsptr.github.io">Personal portfolio</a> · <a href="https://pracodestudio.com">PRACODE Studio</a> · <a href="https://linkedin.com/in/jayyidsptr">LinkedIn</a> · <a href="https://instagram.com/jayyidsptr">Instagram</a></p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639) ![IOS](https://img.shields.io/badge/IOS-%2320232a.svg?style=for-the-badge&logo=apple&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=jayyidsptr&theme=tokyonight&hide_border=false)<br/>
+I'm **Putra**, a full-stack developer and code mentor based in Indonesia. I run **PRACODE Studio**, working on websites, UI/UX design, and system integrations. Here you'll find my public projects, APIs, and experiments.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=jayyidsptr&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
+<a href="https://pracodestudio.com"><picture><source media="(max-width: 600px)" srcset="profile/cards/studio-mobile.svg" width="480" height="305"><img src="profile/cards/studio.svg" width="960" height="180" alt="Currently building PRACODE Studio: websites, UI/UX design, and system integrations for businesses in Indonesia."></picture></a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
+## On GitHub
 
----
-[![](https://visitcount.itsvg.in/api?id=jayyidsptr&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://github.com/jayyidsptr?tab=overview"><picture><source media="(max-width: 600px)" srcset="profile/cards/activity-mobile.svg" width="480" height="520"><img src="profile/cards/activity.svg" width="960" height="400" alt="487 contributions in the last 12 months, 34 public original repos, 82 active days, and a 9-day longest streak. Updated 2026-12-20."></picture></a>
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jayyidsptr) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/jayyidsptr) [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/jayyidsptr) [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/jayyidsptr) 
+<picture><source media="(max-width: 600px)" srcset="profile/cards/languages-mobile.svg" width="480" height="400"><img src="profile/cards/languages.svg" width="960" height="220" alt="Primary languages across my public, non-fork repositories. Repository counts describe this collection, not coding time or proficiency."></picture>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Updated daily. Contributions and streaks cover the last 12 months. Languages count public original repositories.</sub>
+
+## Selected projects
+
+<a href="https://github.com/jayyidsptr/Qosmos"><picture><source media="(max-width: 600px)" srcset="profile/cards/qosmos-mobile.svg" width="480" height="270"><img src="profile/cards/qosmos.svg" width="960" height="174" alt="Qosmos: an open-source REST API for Indonesian elementary, middle, and high school question banks. TypeScript. Open repository."></picture></a>
+
+<a href="https://github.com/jayyidsptr/appSholawat"><picture><source media="(max-width: 600px)" srcset="profile/cards/sholawat-mobile.svg" width="480" height="270"><img src="profile/cards/sholawat.svg" width="960" height="174" alt="appSholawat: a progressive web app for finding and reading sholawat lyrics. JavaScript. Open repository."></picture></a>
+
+<a href="https://github.com/jayyidsptr/dbSholawat"><picture><source media="(max-width: 600px)" srcset="profile/cards/db-sholawat-mobile.svg" width="480" height="270"><img src="profile/cards/db-sholawat.svg" width="960" height="174" alt="dbSholawat: an API for sholawat lyrics in Arabic, Latin script, and translation. JavaScript. Open repository."></picture></a>
+
+<a href="https://github.com/jayyidsptr/praClean"><picture><source media="(max-width: 600px)" srcset="profile/cards/pra-clean-mobile.svg" width="480" height="270"><img src="profile/cards/pra-clean.svg" width="960" height="174" alt="praClean: an interactive Bash utility for Linux server cleanup and maintenance. Shell. Open repository."></picture></a>
+
+[Browse all public repositories](https://github.com/jayyidsptr?tab=repositories)
+
+## Tools & craft
+
+<picture><source media="(max-width: 600px)" srcset="profile/cards/stack-mobile.svg" width="480" height="465"><img src="profile/cards/stack.svg" width="960" height="285" alt="Frontend: TypeScript, React, Next.js. Backend: Node.js, PHP, Laravel. Data and delivery: MySQL, Docker, Vercel. Design: Figma and UI/UX."></picture>
+
+## Let's connect
+
+For website, design, and integration work, [send a project brief to PRACODE Studio](https://pracodestudio.com/#contact).
+
+[Personal portfolio](https://jayyidsptr.github.io) · [LinkedIn](https://linkedin.com/in/jayyidsptr) · [Instagram](https://instagram.com/jayyidsptr) · [CodePen](https://codepen.io/jayyidsptr)
+
+<a href="https://pracodestudio.com/#contact"><picture><source media="(max-width: 600px)" srcset="profile/cards/footer-mobile.svg" width="480" height="285"><img src="profile/cards/footer.svg" width="960" height="225" alt="Have a project in mind? Talk to PRACODE Studio about a website, UI/UX design, or system integration."></picture></a>
