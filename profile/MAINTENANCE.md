@@ -25,7 +25,7 @@ Brand source: the owner's PRACODE project, `designs/social/brand-tokens.json`, `
 - Artwork: only the existing PRACODE mark is used; no decorative symbols, invented portraits, or fake product screenshots.
 - Theme: fixed paper and ink panels intentionally reproduce PRACODE's brand contrast on both GitHub themes.
 - Mobile: each card has separate artwork selected by `<picture>` below 600px, rather than shrinking desktop labels beyond readability.
-- Modern Web Guidance informed the responsive `<picture>` sources, image dimensions, and descriptive text alternatives; GitHub owns the surrounding page styling and may sanitize image-loading hints.
+- Modern Web Guidance informed responsive `<picture>` sources and descriptive text alternatives. SVGs declare their intrinsic dimensions and aspect ratio. HTML images use `width="100%"` with no fixed height because GitHub's Markdown CSS retains HTML height attributes on narrow screens. GitHub also sanitizes image-loading hints.
 - Content: studio ownership was supplied by the owner; project descriptions and counts come from public GitHub repositories. No career history, certifications, or coding-time claims are inferred.
 
 ## Statistics scope
@@ -47,4 +47,4 @@ The Antislop delivery gate was scoped to this README and its SVGs. Hard Gate: pa
 - Keyboard Tab focused the first native studio link with a visible outline in the preview. GitHub controls focus appearance on the live profile.
 - Every unique link was clicked in the rendered preview: studio, personal portfolio, Instagram, GitHub overview, Qosmos, appSholawat, dbSholawat, praClean, repository list, studio contact, and CodePen all navigated to their intended pages. LinkedIn navigated to its authentication wall; public profile contents behind that wall were not inspected. Errors from external sites' advertising/tracking scripts are outside the README.
 
-The browser's loopback access was unavailable, so the local visual preview embedded the exact SVG files as data URLs. Live GitHub rendering and the first Actions run are checked separately after publication.
+The browser's loopback access was unavailable, so the local visual preview embedded the exact SVG files as data URLs. The first live Actions run succeeded, including tests, API refresh, rendering, and committing updated cards. The live GitHub profile loaded all ten images. A GitHub-specific fixed-height issue found during the live mobile check was corrected by relying on the SVGs' intrinsic aspect ratios instead of HTML height attributes.
