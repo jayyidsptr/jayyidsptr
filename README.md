@@ -10,7 +10,7 @@ I'm **Putra**, founder of **PRACODE Studio**, full-stack developer, and code men
 
 ## Code & contributions
 
-<a href="https://github.com/jayyidsptr?tab=overview"><picture><source media="(max-width: 600px)" srcset="profile/cards/activity-mobile.svg"><img src="profile/cards/activity.svg" width="100%" alt="491 contributions in the last 12 months, 34 public original repos, 84 active days, and a 9-day longest streak. Updated 2026-12-20."></picture></a>
+<a href="https://github.com/jayyidsptr?tab=overview"><picture><source media="(max-width: 600px)" srcset="profile/cards/activity-mobile.svg"><img src="profile/cards/activity.svg" width="100%" alt="495 contributions in the last 12 months, 34 public original repos, 84 active days, and a 9-day longest streak. Updated 2026-12-20."></picture></a>
 
 <picture><source media="(max-width: 600px)" srcset="profile/cards/languages-mobile.svg"><img src="profile/cards/languages.svg" width="100%" alt="Primary languages across my public, non-fork repositories. Repository counts describe this collection, not coding time or proficiency."></picture>
 
